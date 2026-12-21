@@ -1,4 +1,4 @@
-name: 'test'
+name: "test"
 on: # rebuild any PRs and main branch changes
   pull_request:
 
@@ -12,7 +12,7 @@ jobs:
         uses: ./
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
-          separator: ','
+          separator: ","
       - name: output results
         shell: bash
         env:
