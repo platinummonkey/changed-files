@@ -1,4 +1,5 @@
 # changed-files GitHub Action
+
 A Faster Github Action to filter for changed files for pull requests.
 
 Other changed-files actions rely on native `git` diffs comparing against the merge-base. While this works releatively well for small-to-medium sized projects. This method doesn't scale well for any moderately or large git codebase. Particularly if this code-base has a large velocity of changes. There becomes a problem with the full clones taking too long, then people often move to shallow clones coupled with incremental enrichment to once again find the merge-base to accurrately compare. Eventually even this solution becomes brittle and difficult to scale.
@@ -32,6 +33,7 @@ It would be expected to use this action for other downstream conditional steps t
 **Default** ``
 
 **Example**
+
 ```
 foo/.*\.json
 bar/.*\.ini
@@ -44,6 +46,7 @@ bar/.*\.ini
 **Default** ``
 
 **Example**
+
 ```
 foo/.*\.json
 bar/.*\.ini
@@ -56,6 +59,7 @@ bar/.*\.ini
 **Default** `` - meaning all.
 
 **Example**
+
 ```
 added
 copied
@@ -73,21 +77,21 @@ foo/a.json,bar/c.ini
 
 ### `only_added`
 
-A list of  only added file paths using the separator.
+A list of only added file paths using the separator.
 
 **Example**
 foo/a.json,bar/c.ini
 
 ### `only_modified`
 
-A list of  only modified file paths using the separator.
+A list of only modified file paths using the separator.
 
 **Example**
 foo/a.json,bar/c.ini
 
 ### `only_deleted`
 
-A list of  only deleted file paths using the separator.
+A list of only deleted file paths using the separator.
 
 **Example**
 foo/a.json,bar/c.ini
@@ -133,7 +137,7 @@ jobs:
         uses: platinummonkey/changed-files@v1
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
-          separator: ','
+          separator: ","
           ignore_files_pattern: |
             foo/.*\.json
           only_files_pattern: |

@@ -1,5 +1,5 @@
-name: 'Faster Changed Files Action'
-description: 'A fast way to get changed files github action'
+name: "Faster Changed Files Action"
+description: "A fast way to get changed files github action"
 branding:
   icon: file-text
   color: purple
@@ -10,19 +10,19 @@ inputs:
   ignore_file_patterns:
     description: "a newline separated list of regex paths to ignore"
     required: false
-    default: ''
+    default: ""
   only_file_patterns:
     description: "a newline separated list of regex paths to only consider"
     required: false
-    default: ''
+    default: ""
   filter_by_status:
     description: "a newline separated list of status to filter by, options are: added,removed,modified,renamed,copied,changed,unchanged"
     required: false
-    default: ''
+    default: ""
   separator:
     description: "the separator to use on output"
     required: false
-    default: ','
+    default: ","
 outputs:
   all_changed_files:
     description: "a list of changed file paths using the separator"
@@ -41,5 +41,5 @@ outputs:
   any_deleted:
     description: '"true" if any files were marked with "deleted" status'
 runs:
-  using: 'node20'
-  main: 'dist/index.js'
+  using: "node20"
+  main: "dist/index.js"
